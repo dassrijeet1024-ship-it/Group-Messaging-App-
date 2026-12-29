@@ -1,7 +1,7 @@
 import socket
 import threading
 
-HOST = '0.0.0.0'
+HOST = '192.168.1.9'
 PORT = 1250
 HEADER = 64
 
