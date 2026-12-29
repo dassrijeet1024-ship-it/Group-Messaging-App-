@@ -20,7 +20,7 @@ def client_handling(conn, addr):
 
 def main():
     # Defining port number, host name, and header length
-    HOST = 'localhost'
+    HOST = '192.168.1.9'
     PORT = 1250
     HEADER = 64
 
