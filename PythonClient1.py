@@ -4,6 +4,8 @@ import sys
 import MySQLdb
 import bcrypt
 
+# Avengers Assemble!
+
 HOST = '192.168.1.9'
 PORT = 1250
 HEADER = 64
