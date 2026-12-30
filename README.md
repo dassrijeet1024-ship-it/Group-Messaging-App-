@@ -3,9 +3,12 @@ A basic group chatting app.
 
 How to Use:
 
-Open the PythonServer.py file first using the terminal.
+1. Download the .zip file of the repo
 
-Secondly, open the PythonClient1.py file two or more
-times (number of times you open it will be the number
-of clients connected to the server) using the terminal.
+2. Extract files from .zip 
 
+3. Open terminal in the folder where the repo code is stored after extraction
+
+4. Activate the virtual environment using the command: source venv/bin/activate
+
+5. Run the Client.py file using the command: python3 PythonClient1.py
